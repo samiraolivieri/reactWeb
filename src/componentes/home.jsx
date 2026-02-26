@@ -4,7 +4,6 @@ function Home(){
 
     return (
         <>
-        <divclassName="hr">
           <h1>Home</h1>
         </>
       )
